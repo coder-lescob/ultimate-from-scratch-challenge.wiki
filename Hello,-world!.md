@@ -64,7 +64,7 @@ This assembly code is what we'll use to exit our program. Though we have no asse
 
 But this is only to exit the app. We need to print hello, world! before
 
-## print
+### print
 
 Do you like the comfort of python where print is just one line? Me too, welcome to assembly where it doesn't.
 
@@ -92,7 +92,7 @@ Now assemble it using your mind and a paper.
 73000000 ; ecall
 ```
 
-## Full machine code
+### Full machine code
 
 You should en up with something like:
 
@@ -124,7 +124,7 @@ Your full executable should look like:
 00000070: 210a                                     !.
 ```
 
-# make the executable
+## make it executable in the challenge distro
 
 First use the printf command to write the raw binary to a file named hello.bin.
 
