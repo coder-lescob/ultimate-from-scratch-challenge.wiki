@@ -58,7 +58,7 @@ addi  x17, x0, 64 ; syscall num 64 = write
 ecall             ; trigger
 ```
 
-Now we must solve the hello_offset, easy first we put the string hello, world! after the last instruction, the first thing we do in our program is write then we exit. exit takes 3 instructions, write takes 4 instructions after the auipc. each instructions is 4 bytes so we get (3 + 4) * 4 = 32. so hello_offset = 32 = 0x20.
+Now we must solve the hello_offset, easy first we put the string hello, world! after the last instruction, the first thing we do in our program is write then we exit. exit takes 3 instructions, write takes 5 instructions after the auipc (included). each instructions is 4 bytes so we get (3 + 5) * 4 = 32. so hello_offset = 32 = 0x20.
 
 Now assemble it using your mind and a paper.
 
