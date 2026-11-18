@@ -2,7 +2,7 @@
 
 Before attending any question you may want to get access to the right knowledge to make this.
 
-First we have to find the instruction set of riscv32 which is [here](https://msyksphinz-self.github.io/riscv-isadoc/) and the [linux syscalls for riscv32](https://syscalls.mebeim.net/?table=riscv/32/rv32/latest). Though remark that the registers in the syscall table are labeled a0-a7. Theses are not the real registers the real registers are x10-x17 which a0-a7 maps into.
+Firstly we need [the instruction set of riscv32](https://msyksphinz-self.github.io/riscv-isadoc/) and the [linux syscalls for riscv32](https://syscalls.mebeim.net/?table=riscv/32/rv32/latest). Though remark that the registers in the syscall table are labeled a0-a7. Theses are not the real registers the real registers are x10-x17 which a0-a7 maps into.
 
 | hardware register | pseudo register | function                                                  |
 |-------------------|-----------------|-----------------------------------------------------------|
