@@ -4,4 +4,5 @@ Welcome to the wiki, here you may find my path through this challenge but don't 
 
 ## Table of contents
 
+- [Required knowledge]()
 - [Hello, world!](https://github.com/coder-lescob/ultimate-from-scratch-challenge/wiki/Hello,-world!)
