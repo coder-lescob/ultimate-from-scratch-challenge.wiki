@@ -76,13 +76,13 @@ Now assemble it using your mind and a paper.
 You should en up with something like:
 
 ```Machine Code
-13050100 ; addi  x10, x0, 1
+13051000 ; addi  x10, x0, 1
 97050000 ; auipc x11, 0
 93850502 ; addi  x11, x11, 0x20      
 1306e000 ; addi  x12, x0, 14 
 93080004 ; addi  x17, x0, 64
 73000000 ; ecall
-9808d005 ; addi x7, x0, x05d
+9308d005 ; addi x7, x0, x05d
 13050000 ; addi x10, x0, 0
 73000000 ; ecall
 Hello, world!\n ; \n is new line
