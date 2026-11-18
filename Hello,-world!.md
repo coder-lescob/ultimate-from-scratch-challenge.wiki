@@ -36,7 +36,7 @@ In order to exit the app properly we must ask the operating system using what's 
 This assembly code is what we'll use to exit our program. Though we have no assembler so we must do it manually. Use the specifications from [here](https://msyksphinz-self.github.io/riscv-isadoc/) to assemble it and do not forget that you have to store it little endian which means that the bytes are backwards looking. At the end we should end up with:
 
 ```Machine Code
-9808d005 ; addi x7, x0, x05d
+9308d005 ; addi x7, x0, x05d
 13050000 ; addi x10, x0, 0
 73000000 ; ecall
 ```
@@ -63,7 +63,7 @@ Now we must solve the hello_offset, easy first we put the string hello, world! a
 Now assemble it using your mind and a paper.
 
 ```Machine Code
-13050100 ; addi  x10, x0, 1
+13051000 ; addi  x10, x0, 1
 97050000 ; auipc x11, 0
 93850502 ; addi  x11, x11, 0x20      
 1306e000 ; addi  x12, x0, 14 
