@@ -8,9 +8,7 @@ Today we're gonna make a Hello, world! program inside this challenge repo.
 
 This challenge support both bFLT and ELF executable format. Choose the one you like the most, but considering that bFLT is easier and smaller I'm gonna go this route.
 
-First the bFLT header is composed 4 bytes big endian, first a magic which just identifies the file format **bFLT** in this case; a format version usually 4; the offset to the entry point; the offset to the data section; the offset to the end of the data section; the offset to the end of the bss section; the stack size required; the start of the relocation table; the number of relocations; the flags and the build date. Finally there are 20 bytes of 0s to fill the space up to a length of 64. All theses offset are from the start of the file.
-
-The dump of the head should look like so:
+The dump of the header should look like so:
 
 ```Dump
 00000000: 6246 4c54 0000 0004 0000 0040 0007 d2e0  bFLT.......@....
